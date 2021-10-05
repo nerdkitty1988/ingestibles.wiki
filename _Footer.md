@@ -1,1 +1,1 @@
-Copyright 2021 Johnny Park, Meitong Qu, Darren Via II, Jami Travers
+October 2021 Johnny Park, Meitong Qu, Darren Via II, Jami Travers
