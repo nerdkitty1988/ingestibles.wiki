@@ -15,8 +15,3 @@ A rough sketch of how the site should look.
 
 ## [Routes](https://github.com/nerdkitty1988/ingestibles/wiki/Routes)
 A list of the routes that exist on the site and what they do.
-
-
-
-Scorecard Link: https://docs.google.com/spreadsheets/d/1GXQ_SN3WNGpQPH78ZatscKhJvWkwzdipbMzNesZlYxk/edit?usp=sharing
-
