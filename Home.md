@@ -5,7 +5,7 @@ This web app will be based off of [Instructables](https://www.instructables.com/
 
 ## [User Stories](https://github.com/nerdkitty1988/ingestibles/wiki/User-Stories)
 
-## [Database Schema]()
+## [Database Schema](https://github.com/nerdkitty1988/ingestibles/wiki/Database-Schema)
 
 
 
