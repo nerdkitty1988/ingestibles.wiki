@@ -7,6 +7,8 @@ This web app will be based off of [Instructables](https://www.instructables.com/
 
 ## [Database Schema](https://github.com/nerdkitty1988/ingestibles/wiki/Database-Schema)
 
+## [Wire Frame](https://github.com/nerdkitty1988/ingestibles/wiki/Wire-Frame)
+
 
 
 Scorecard Link: https://docs.google.com/spreadsheets/d/1GXQ_SN3WNGpQPH78ZatscKhJvWkwzdipbMzNesZlYxk/edit?usp=sharing
