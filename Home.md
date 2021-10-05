@@ -9,6 +9,8 @@ This web app will be based off of [Instructables](https://www.instructables.com/
 
 ## [Wire Frame](https://github.com/nerdkitty1988/ingestibles/wiki/Wire-Frame)
 
+## [Routes](https://github.com/nerdkitty1988/ingestibles/wiki/Routes)
+
 
 
 Scorecard Link: https://docs.google.com/spreadsheets/d/1GXQ_SN3WNGpQPH78ZatscKhJvWkwzdipbMzNesZlYxk/edit?usp=sharing
