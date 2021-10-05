@@ -1,1 +1,1 @@
-October 2021 Johnny Park, Meitong Qu, Darren Via II, Jami Travers
+October 2021 [Johnny Park](https://github.com/gobugi), [Meitong Qu](https://github.com/MayUWish), [Darren Via II](https://github.com/aivnerrad), [Jami Travers](https://github.com/nerdkitty1988)
