@@ -11,7 +11,7 @@ Detailed description on how users should be able to interact with the site.
 A visual representation of how the database is constructed.
 
 ## [Wire Frame](https://github.com/nerdkitty1988/ingestibles/wiki/Wire-Frame)
-A rough sketch of how the site should look.
+Screenshots of cloned site for reference.
 
 ## [Routes](https://github.com/nerdkitty1988/ingestibles/wiki/Routes)
 A list of the routes that exist on the site and what they do.
