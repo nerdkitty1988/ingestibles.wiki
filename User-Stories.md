@@ -1,5 +1,4 @@
 # User Stories Wiki Page
-# NEED TO EDIT FOR OUR SITE
 
 ## User Stories
 ### **Sign Up**
@@ -9,7 +8,7 @@
         * I would like the website to log me in upon successful completion of the sign-up form.
             * So that I can seamlessly access the site's functionality
     * When I enter invalid data on the sign-up form:
-        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid                 
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid
           entries (except my password).
         * So that I can try again without needing to refill forms I entered valid data into.
 
@@ -20,10 +19,10 @@
         * I would like the website to log me in upon successful completion of the lob-up form.
             * So that I can seamlessly access the site's functionality
     * When I enter invalid data on the log-up form:
-        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid 
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid
           entries (except my password).
             * So that I can try again without needing to refill forms I entered valid data into.
-        * If I happen to login with and email or username that is not yet in the system, I will get an error message saying 
+        * If I happen to login with and email or username that is not yet in the system, I will get an error message saying
           "this email does not exist"
         * If I happen to login with the wrong password, I will get an error message saying "Invalid password"
 
@@ -41,51 +40,58 @@
         * I can log out of my account and be redirected to the landing page `/`, which will have prompts for logging in.
             * So that I can easily log out to keep my information secure.
 
-### **Create Lists**
-* As a logged in user, I want to be able to create new lists.
-    * When I'm on the `/home` page:
-        * I can write and submit a new list. `/list/:listId`
-            * So that I can record my stored my tasks.
-                
-                _Note: one list has many tasks_
+### **Create Recipes**
+* As a logged in user, I want to be able to create new recipes.
+    * When I'm on the `/home` or `/recipes` or `/my_plate` page:
+        * I can write and submit a new recipe. `/recipes/new_recipe`
 
-### **Create Tasks**
-* As a logged in user, I want to be able to create new tasks.
-    * When I'm on the `/list/:listId` page:
-        * I can write and submit a new task. 
-            * So that I can record my stored my tasks.
 
-                _Note: one task can have many lists_
+### **Create Comments**
+* As a logged in user, I want to be able to create comments on recipes.
+    * When I'm on the `/recipes/:recipeName_recipeId` page:
+        * I can click the 'Add Comment' button and add a comment.
+
+
+### **Create Tags**
+* As a logged in user, I want to be able to create new tags in my new recipe.
+    * When I'm on the `/recipes/new_recipe` page:
+        * I can add tags to a recipe to help users search tag categories
+
 
 ###  Search
-* As a logged in user, I want to be able to search through my contacts, tasks, and lists.
-    * When I'm on the `/home` page:
-        * I can search for either contacts, tasks, or lists.
-            * So that I can quickly access specific contacts, tasks, and lists.
+* As a logged in user, I want to be able to search through my recipes "name", "ingredients", and "tags".
+    * When I'm on any page:
+        * I can search for recipes.
+            * Search results will show on seperate results page after submission [BONUS: Dynamic search]
 
-### (Un)Check Items as Complete
-* As a logged in user, I want to be able to check off items as complete.
-    * When I am on the `/list/:id`:
-        * I should be able to click a button/checkbox to mark as complete.
-                
-            _Note: Marked as complete has the option to delete, but visually shows completed._
 
-  _Note: This should be done dynamically_
+### (Un)Check Recipe Like Button
+* As a logged in user, I want to be able click the like button on a recipe.
+    * When I am on the `/recipes`, `/my_plate`, or `/recipes/:recipeName_recipeId`:
+        * I should be able to click a button/checkbox/cute heart to like the recipe.
+        * If I have liked the recipe, I can click the same button to unlike.
+        _Note: This will be a joins table_
 
-### Edit Tasks
-* As a logged in user, I want to be able to edit my tasks.
-    * When I am on the `/lists` page:
-        * I can click the edit button that is next to the task I want to edit.
 
-            _Note: This should change the task to the updated task._
 
-### Edit List Names
-* As a logged in user, I want to be able to edit the name of my lists.
-    * When I am on the `/home` page:
-        * I can click on the edit button this is next to the list name I want to edit.
-            _Note: This should change the list name to the updated list name._
+### Edit Recipes
+* As a logged in user, I want to be able to edit only my recipes.
+    * When I am on the `/my_plate` page:
+        * I can click the edit button that is next to the recipe I want to edit.
+    * When I am on the `/recipes/:recipeName_recipeId` page:
+        * I can click on the edit button in the section I want to edit to dynamically edit single sections.
 
-### Edit User Information
-* As a logged in user, I want to be able to edit user information.
-    * When I am on the `/list/:id` page, I can click on "profile" on my nav bar.
-        * I can click on the edit button to edit the whole profile
+
+### Edit Comments
+* As a logged in user, I want to be able to edit my comments on recipes.
+    * When I am on the `/recipes/:recipeName_recipeId` page:
+        * I can click on the edit button this is next to the comment that I wrote that I want to edit.
+
+### Delete Comments
+* As a logged in user, I want to be able to delete my comments on recipes.
+    * When I am on the `/recipes/:recipeName_recipeId` page, I can click on the delete button beside the comment I want to delete.
+
+
+### Delete Recipes
+* As a logged in user, I want to be able to delete my recipes.
+    * When I am on the `/my_plate` page, I can click on the delete button beside the recipe I want to delete.
