@@ -56,3 +56,10 @@ This page is used for post/delete of likes
 #### Be able to edit recipe and recipe items
 This page will allow a user to edit a recipe by allowing edits of the recipe class, the ingredients class, the instructions class, and the media class by having edit buttons next to each item on this page.
 * `PATCH /recipes/:id`, `PATCH /instructions/:id`, `PATCH /ingredients/:id`, `PATCH /media/:id`, `DELETE /recipes/:id`, `DELETE/instructions/:id`, `DELETE /ingredients/:id`, `DELETE /media/:id`,
+
+
+# API Routes
+
+### `api/recipes`
+
+* `POST /recipes` - create new recipe.
