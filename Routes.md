@@ -64,9 +64,12 @@ edit/extra by mqu, which would need to be merged with above:
 
 ### `api/recipes`
 
-* `POST /recipes` - create new recipe and its associate tags, ingredients, instructions, media.
+* `POST api/recipes` - create new recipe and its associate tags, ingredients, instructions, media.
+* `POST api/recipes/edit/:recipeId` - edit recipe and its associate tags, ingredients, instructions, media.
+* `POST api/recipes/delete/:recipeId` - delete recipe and its associate tags, ingredients, instructions, media.
 
 # Front-End Routes
 
 
 * `/recipes/new_recipe` - form to create new recipe and its associate tags, ingredients, instructions, media.
+* `/recipes/edit/:recipeId` - form to edit recipe and its associate tags, ingredients, instructions, media.
