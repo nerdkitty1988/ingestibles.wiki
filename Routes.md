@@ -68,8 +68,12 @@ edit/extra by mqu, which would need to be merged with above:
 * `POST api/recipes/edit/:recipeId` - edit recipe and its associate tags, ingredients, instructions, media.
 * `POST api/recipes/delete/:recipeId` - delete recipe and its associate tags, ingredients, instructions, media.
 
-# Front-End Routes
+### `api/likes`
 
+* `POST api/likes` - create likes to the recipe if there is no like by the current user, otherwise unlike it.
+
+
+# Front-End Routes
 
 * `/recipes/new_recipe` - form to create new recipe and its associate tags, ingredients, instructions, media.
 * `/recipes/edit/:recipeId` - form to edit recipe and its associate tags, ingredients, instructions, media.
