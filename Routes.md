@@ -70,7 +70,7 @@ edit/extra by mqu, which would need to be merged with above:
 
 ### `api/likes`
 
-* `POST api/likes` - create likes to the recipe if there is no like by the current user, otherwise unlike it.
+* `POST api/likes/:recipeId` - create likes to the recipe if there is no like by the current user, otherwise unlike it.
 
 
 # Front-End Routes
