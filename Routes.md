@@ -65,6 +65,7 @@ edit/extra by mqu, which would need to be merged with above:
 ### `api/recipes`
 
 * `POST api/recipes` - create new recipe and its associate tags, ingredients, instructions, media.
+* `GET api/recipes/edit/:recipeId` - get an edit form, with pre-filled information of recipe and its associate tags, ingredients, instructions, media.
 * `POST api/recipes/edit/:recipeId` - edit recipe and its associate tags, ingredients, instructions, media.
 * `POST api/recipes/delete/:recipeId` - delete recipe and its associate tags, ingredients, instructions, media.
 
