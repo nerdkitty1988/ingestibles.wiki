@@ -37,7 +37,7 @@ This page allows the user to view and edit their profile
 
 ### `/recipes/my_plate`
 #### Be able to view recipes associated with the logged-in user
-This page allows the user to view the recipes created and liked by him/her
+This page allows the user to view the recipes created and liked by him/her and access to edit and delete button of recipes created by the user
 
 
 ### `*`
