@@ -7,7 +7,7 @@
   * Logged in users are directed to the homepage, which displays discovery mechanisms for finding new recipes, grouped into categories
   * Logged out users are directed to homepage with recipes in different groups
 
-### 2. Recipe
+### 2. Recipes
   * All recipes display name, ingredients/measurements, instructions, pictures, videos, tips, and tags
   * All users can see all recipes
   * All recipes keep track of how many likes it has received
