@@ -18,5 +18,5 @@ Screenshots of cloned site for reference.
 ## [Frontend Routes](https://github.com/nerdkitty1988/ingestibles/wiki/Routes)
 A list of the routes that exist on the site and what they do.
 
-## [API Documentation](https://github.com/nerdkitty1988/ingestibles/wiki/Routes)
+## [API Documentation](https://github.com/nerdkitty1988/ingestibles/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
