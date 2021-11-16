@@ -15,7 +15,7 @@ A visual representation of how the database is constructed.
 ## [Wire Frame](https://github.com/nerdkitty1988/ingestibles/wiki/Wire-Frame)
 Screenshots of cloned site for reference.
 
-## [Frontend Routes](https://github.com/nerdkitty1988/ingestibles/wiki/Routes)
+## [Frontend Routes](https://github.com/nerdkitty1988/ingestibles/wiki/Frontend-Routes)
 A list of the routes that exist on the site and what they do.
 
 ## [API Documentation](https://github.com/nerdkitty1988/ingestibles/wiki/API-Documentation)
