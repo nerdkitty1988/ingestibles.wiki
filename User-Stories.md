@@ -4,7 +4,7 @@
 ### **Sign Up**
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
     * When I'm on the `/signup` page:
-        * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+        * I would like to be able to enter my email, username, preferred password, biography and upload profile picture on a clearly laid out form.
         * I would like the website to log me in upon successful completion of the sign-up form.
             * So that I can seamlessly access the site's functionality
     * When I enter invalid data on the sign-up form:
@@ -15,7 +15,7 @@
 ### **Login**
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
     * When I'm on the `/login` page:
-        * I would like to be able to enter my email or username and password on a clearly laid out form.
+        * I would like to be able to enter my email and password on a clearly laid out form.
         * I would like the website to log me in upon successful completion of the lob-up form.
             * So that I can seamlessly access the site's functionality
     * When I enter invalid data on the log-up form:
@@ -42,13 +42,13 @@
 
 ### **Create Recipes**
 * As a logged in user, I want to be able to create new recipes.
-    * When I'm on the `/home` or `/recipes` or `/my_plate` page:
+    * When I'm on any page, I can click a button to access create recipe form:
         * I can write and submit a new recipe. `/recipes/new_recipe`
 
 
 ### **Create Comments**
 * As a logged in user, I want to be able to create comments on recipes.
-    * When I'm on the `/recipes/:recipeName_recipeId` page:
+    * When I'm on the `/recipes/:recipeId` page:
         * I can click the 'Add Comment' button and add a comment.
 
 
@@ -62,14 +62,14 @@
 * As a logged in user, I want to be able to search through my recipes "name", "ingredients", and "tags".
     * When I'm on any page:
         * I can search for recipes.
-            * Search results will show on seperate results page after submission [BONUS: Dynamic search]
+            * I will be displayed with a dynamic search result per change of input
 
 
 ### (Un)Check Recipe Like Button
 * As a logged in user, I want to be able click the like button on a recipe.
-    * When I am on the `/recipes`, `/my_plate`, or `/recipes/:recipeName_recipeId`:
+    * When I am on the `/recipes/:recipeId`:
         * I should be able to click a button/checkbox/cute heart to like the recipe.
-        * If I have liked the recipe, I can click the same button to unlike.
+        * If I have liked the recipe, I can click the same button to unlike the recipe.
         _Note: This will be a joins table_
 
 
@@ -78,18 +78,18 @@
 * As a logged in user, I want to be able to edit only my recipes.
     * When I am on the `/my_plate` page:
         * I can click the edit button that is next to the recipe I want to edit.
-    * When I am on the `/recipes/:recipeName_recipeId` page:
+    * When I am on the `/recipes/:recipeId` page:
         * I can click on the edit button in the section I want to edit to dynamically edit single sections.
 
 
 ### Edit Comments
 * As a logged in user, I want to be able to edit my comments on recipes.
-    * When I am on the `/recipes/:recipeName_recipeId` page:
-        * I can click on the edit button this is next to the comment that I wrote that I want to edit.
+    * When I am on the `/recipes/edit/:recipeId` page:
+        * I will be prompted with a pre-filled edit form where I can edit recipes' introduction steps, ingredients, photo/video and tags
 
 ### Delete Comments
 * As a logged in user, I want to be able to delete my comments on recipes.
-    * When I am on the `/recipes/:recipeName_recipeId` page, I can click on the delete button beside the comment I want to delete.
+    * When I am on the `/recipes/:recipeId` page, I can click on the delete button beside the comment I want to delete.
 
 
 ### Delete Recipes
