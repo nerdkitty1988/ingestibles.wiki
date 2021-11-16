@@ -1,5 +1,3 @@
-# API Routes
-
 ### `api/recipes`
 
 * `POST api/recipes` - create new recipe and its associate tags, ingredients, instructions, media.
