@@ -41,8 +41,8 @@ This page allows the user to view the recipes created and liked by him/her
 
 
 ### `*`
-#### Be able to search and view dynamic search result on all pages through Nav Bar
-All pages will have access to Nav Bar and show the results for the search bar submission
+#### Be able to search and view search result
+All pages will have access to Nav Bar and show the dynamic results for the search bar submission
 
 
 
