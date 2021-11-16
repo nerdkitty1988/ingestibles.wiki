@@ -24,7 +24,7 @@ This page displays a specific recipe with all of its details(Media, ingredients,
 
 ### `/recipes/new_recipe`
 #### Be able to create recipe and recipe items
-This page will display a form tocreate new recipe and its associate tags, ingredients, instructions, media.
+This page will display a form to create new recipe and its associate tags, ingredients, instructions, media.
 
 ### `/recipes/edit/:recipeId`
 #### Be able to edit recipe and recipe items
